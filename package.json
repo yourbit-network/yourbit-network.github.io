@@ -16,11 +16,11 @@
     "scan:dist": "gitleaks dir --redact --config .gitleaks.toml dist"
   },
   "dependencies": {
-    "astro": "7.3.7"
+    "astro": "7.4.14"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.10",
-    "sharp": "0.35.5",
+    "@astrojs/check": "0.9.12",
+    "sharp": "0.35.6",
     "typescript": "~5.9.3"
   }
 }
